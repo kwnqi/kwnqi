@@ -25,6 +25,6 @@
 
 ## 🔗 Links
 > + ****[YouTube](https://www.youtube.com/@kwnqi)****
-> + ****[My Anime List](https://myanimelist.net/animelist/kwnqi)**** & ****[AniList](https://anilist.co/user/kwnqi/)****
+> + ****[My Anime List](https://myanimelist.net/animelist/kwnqi)****, ****[AniList](https://anilist.co/user/kwnqi/)**** & ****[LetterBoxd](https://letterboxd.com/kwnqi/)****
 > + ****[Games (Backloggd)](https://backloggd.com/u/Kendi/)****
 > + ****[VocaDB](https://vocadb.net/Profile/Kendi)****
